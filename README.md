@@ -1,5 +1,7 @@
 # Load Forecast API and Anomaly Alerts
 
+![When demand breaks the forecast Measure the gap between actual and forecast demand and flag deviations above ten percent. slot: 09:00   ·   error kw: 4   ·   alert: 0](assets/project-illustration.jpg)
+
 **Portfolio project #44**  
 **Target roles:** Developer  
 **Suggested stack:** Python, FastAPI, scikit-learn
