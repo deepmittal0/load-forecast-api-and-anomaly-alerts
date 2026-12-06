@@ -1,13 +1,14 @@
-# Load Forecast API and Anomaly Alerts
+# Load Forecast and Anomaly Alerts
 
-![When demand breaks the forecast Measure the gap between actual and forecast demand and flag deviations above ten percent. slot: 09:00   ·   error kw: 4   ·   alert: 0](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #44**  
-**Target roles:** Developer  
-**Suggested stack:** Python, FastAPI, scikit-learn
+A seasonal-naive hourly demand baseline with three-sigma residual alerts and MAPE evaluation helper.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+## Quick start
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+```bash
+python load_forecast.py --actual 150
+python -m unittest discover -s tests
+```
+
+All examples are synthetic. Zero actuals are excluded from MAPE. This local baseline does not yet include a trained gradient-boosting model, API, or deployed dashboard.
